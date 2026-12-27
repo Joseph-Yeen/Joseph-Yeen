@@ -6,7 +6,7 @@
 
 <p align="center">
   Indie Android developer behind <b>Yeentech</b>.<br>
-  I build simple, useful tools for Arabic content creators and small businesses.
+  I build simple, useful tools for content creators and small businesses.
 </p>
 
 <p align="center">
